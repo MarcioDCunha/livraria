@@ -26,7 +26,7 @@
                     <td class="center"><?= $this->Number->format($livro->Codl) ?></td>
                     <td><?= h($livro->Titulo) ?></td>
                     <td><?= h($livro->Editora) ?></td>
-                    <td class="center"><?= $this->Number->format($livro->Edicao) ?></td>
+                    <td class="center"><?= $this->Number->format($livro->Edicao) ?>ª</td>
                     <td class="center"><?= h($livro->AnoPublicacao) ?></td>
                     <td>R$ <?= $this->Number->format($livro->Preco) ?></td>
                     <td class="actions center">

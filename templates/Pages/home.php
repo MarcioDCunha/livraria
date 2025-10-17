@@ -62,12 +62,10 @@ endif;
     <?= $this->Html->charset() ?>
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>
-        CakePHP: the rapid development PHP framework:
+        Livraria Passárgada:
         <?= $this->fetch('title') ?>
     </title>
-    <!-- <= $this->Html->meta('icon') ?> -->
     <?= $this->Html->meta('icon', 'favicon.png', ['type' => 'image/png']) ?>
-    <!-- <php echo $this->Html->meta('livros_icon.png', '/favicon.png', ['type' => 'icon']); ?> -->
         
 
 
@@ -110,9 +108,6 @@ endif;
                     <div class="column">
                         <h4><a href="<?= $this->Url->build('/assunto') ?>">Assuntos</a></h4>
                         <ul>
-                        <!-- <?php foreach ($assunto as $assunto): ?>
-                            <li class="bullet success"><?= h($assunto->Descricao) ?></li>
-                            <?php endforeach; ?> -->
                         </ul>
                     </div>
                 </div>

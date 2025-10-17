@@ -14,7 +14,7 @@
  * @var \App\View\AppView $this
  */
 
-$cakeDescription = 'CakePHP: the rapid development php framework';
+$cakeDescription = 'Livraria Passárgada';
 ?>
 <!DOCTYPE html>
 <html lang="pt-BR" >
@@ -38,15 +38,12 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
         <div class="top-nav-title">
             <a href="<?= $this->Url->build('/') ?>" title="Voltar à pagina inicial">
                 <?= $this->Html->image('tit_livros.png') ?>
-                <!-- <img src="https://cakephp.org/v2/img/logos/CakePHP_Logo.svg" width="350" /> -->
             </a>
         </div>
         <div class="top-nav-links">
             <div><a href="<?= $this->Url->build('/livro') ?>">Livros</a></div>
             <div><a href="<?= $this->Url->build('/autor') ?>">Autores</a></div>
             <div><a href="<?= $this->Url->build('/assunto') ?>">Assuntos</a></div>
-            <!-- <a target="_blank" rel="noopener" href="https://book.cakephp.org/4/">Documentation</a>
-            <a target="_blank" rel="noopener" href="https://api.cakephp.org/">API</a> -->
         </div>
     </nav>
     <main class="main">
@@ -55,7 +52,6 @@ $cakeDescription = 'CakePHP: the rapid development php framework';
             <?= $this->fetch('content') ?>
         </div>
     </main>
-    <!-- <footer>
-    </footer> -->
+
 </body>
 </html>
