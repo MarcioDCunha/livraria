@@ -1,0 +1,728 @@
+msgid "Units to Rent"
+msgstr "Apartamentos para Alugar"
+
+msgid "Units to Sale"
+msgstr "Apartamentos a Venda"
+
+msgid "Actions"
+msgstr "Ações"
+
+msgid "Add Livro"
+msgstr "Adicionar Livro"
+
+msgid "Happy birthday to you..."
+msgstr "Feliz Aniversário !!"
+
+msgid "Administrative Place"
+msgstr "Administração do Site"
+
+msgid "Configurations Place"
+msgstr "Configurações do Site"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "of"
+msgstr "de"
+ 
+msgid "showing"
+msgstr "Mostrando"
+
+msgid "record(s)"
+msgstr "itens"
+
+msgid "out of"
+msgstr "de"
+
+msgid "total"
+msgstr "total"
+
+// ---------------------------------------------------------------------------
+
+msgid "List Blocks"
+msgstr "Blocos"
+
+msgid "Add Blocks"
+msgstr "Inserir Novo Bloco"
+
+msgid "Edit Blocks"
+msgstr "Editar Bloco"
+
+msgid "Blocks"
+msgstr "Blocos"
+
+msgid "Block"
+msgstr "Bloco"
+
+// ---------------------------------------------------------------------------
+
+msgid "List Apartments"
+msgstr "Apartamentos"
+
+msgid "Add Apartment"
+msgstr "Inserir Novo Apartamento"
+
+msgid "Edit Apartment"
+msgstr "Editar Apartamento"
+
+msgid "Apartment Data"
+msgstr "Dados do Apartamento"
+
+msgid "Apartments"
+msgstr "Apartamentos"
+
+msgid "Apartment"
+msgstr "Apartamento"
+
+msgid "id_bloco"
+msgstr "Bloco"
+
+msgid "nr_apto"
+msgstr "Nº Apto"
+
+
+msgid "Vaga Alug P Papel"
+msgstr "Vaga Alugada?"
+
+
+msgid "The apartment has been updated."
+msgstr "O Apartamento foi atualizado com sucesso!"
+
+msgid "The apartment could not be updated. Please, try again."
+msgstr "O Apartamento não foi atualizado com sucesso. Por favor, tente novamente!"
+
+// ---------------------------------------------------------------------------
+
+msgid "List Areas"
+msgstr "Áreas Comuns"
+
+msgid "Add Area"
+msgstr "Inserir Nova Área Comum"
+
+msgid "Edit Area"
+msgstr "Editar Área Comum"
+
+msgid "Areas"
+msgstr "Áreas Comuns"
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Prefixes"
+msgstr "Pronomes"
+
+msgid "Add Prefix"
+msgstr "Inserir Novo Pronome"
+
+msgid "Edit Prefix"
+msgstr "Editar Pronome"
+
+msgid "Prefixes"
+msgstr "Pronomes"
+
+msgid "name"
+msgstr "Nome"
+
+msgid "description"
+msgstr "Descrição"
+
+msgid "The prefix has been saved."
+msgstr "O pronome foi inserida com sucesso!"
+
+msgid "The prefix could not be saved. Please, try again."
+msgstr "O pronome não foi cadastrada com sucesso. Por favor, tente novamente!"
+
+
+msgid "The prefix has been updated."
+msgstr "O pronome foi atualizado com sucesso!"
+
+msgid "The prefix could not be updated. Please, try again."
+msgstr "O pronome não foi atualizado com sucesso. Por favor, tente novamente!"
+
+// ---------------------------------------------------------------------------
+
+msgid "List People"
+msgstr "Pessoas"
+
+
+msgid "Add Person"
+msgstr "Inserir Nova Pessoa"
+
+msgid "Edit Person"
+msgstr "Editar Pessoa"
+
+msgid "People"
+msgstr "Pessoas"
+
+msgid "My Data"
+msgstr "Meus Dados"
+
+
+msgid "id"
+msgstr "Nº"
+
+msgid "prefixo"
+msgstr "pron."
+
+msgid "apelido"
+msgstr "apelido"
+
+msgid "Name"
+msgstr "Nome"
+
+msgid "name"
+msgstr "nome"
+
+msgid "dt_nasc"
+msgstr "dt_nasc"
+
+msgid "Date of birth"
+msgstr "Data de Nascimento"
+
+msgid "nr_identidade"
+msgstr "identidade"
+
+msgid "org_exp"
+msgstr "org_exp"
+
+msgid "nr_cpf"
+msgstr "CPF"
+
+msgid "nr_tel_res"
+msgstr "tel_res"
+
+msgid "nr_tel_com"
+msgstr "tel_com"
+
+msgid "nr_cel"
+msgstr "celular"
+
+msgid "email"
+msgstr "e-mail"
+
+msgid "created"
+msgstr "dt_criação"
+
+msgid "id_user_inclusao"
+msgstr "incluido por"
+
+msgid "modified"
+msgstr "dt_modificação"
+
+msgid "id_user_modified"
+msgstr "modificado por"
+
+msgid "The person has been saved."
+msgstr "A pessoa foi cadastrada com sucesso!"
+
+msgid "The person could not be saved. Please, try again."
+msgstr "A pessoa não foi cadastrada. Por favor, tente novamente!"
+
+msgid "The person has been updated."
+msgstr "A pessoa foi atualizada com sucesso!"
+
+msgid "The person could not be updated. Please, try again."
+msgstr "A pessoa não foi atualizada. Por favor, tente novamente!"
+
+// ---------------------------------------------------------------------------
+
+msgid "List Users"
+msgstr "Usuários"
+
+msgid "Add User"
+msgstr "Inserir Novo Usuário"
+
+msgid "Edit User"
+msgstr "Editar Usuário"
+
+msgid "Users"
+msgstr "Usuários"
+
+msgid "The user has been saved."
+msgstr "O usuário foi criado com sucesso!"
+
+msgid "The user has been updated."
+msgstr "O usuário foi atualizado com sucesso!"
+
+
+msgid "The user could not be saved. Please, try again."
+msgstr "O usuário não foi cadastrado com sucesso. Por favor, tente novamente!"
+
+msgid "You are not authorized to access that location."
+msgstr "Você não está autorizado a acessar esta página sem estar logado !"
+
+msgid "Please enter your e-mail and password"
+msgstr "Informe E-Mail e Senha."
+
+msgid "email"
+msgstr "E-Mail"
+
+msgid "password"
+msgstr "Senha"
+
+msgid "Login"
+msgstr "Entrar"
+
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Profiles"
+msgstr "Perfis"
+
+msgid "Add Profile"
+msgstr "Inserir Novo Perfil"
+
+msgid "Edit Profile"
+msgstr "Editar Perfil"
+
+msgid "Profiles"
+msgstr "Perfis"
+
+msgid "Profile"
+msgstr "Perfil"
+
+msgid "The profile has been saved."
+msgstr "O Perfil foi cadastrado com sucesso !"
+
+msgid "The profile could not be saved. Please, try again."
+msgstr "O Perfil não foi cadastrado com sucesso. Por favor, tente novamente!"
+
+msgid "The profile has been updated."
+msgstr "O Perfil foi atualizado com sucesso !"
+
+msgid "The profile could not be updated. Please, try again."
+msgstr "O Perfil não foi atualizado com sucesso. Por favor, tente novamente!"
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Papers"
+msgstr "Papéis"
+
+msgid "Add Paper"
+msgstr "Inserir Novo Papel"
+
+msgid "Edit Paper"
+msgstr "Editar Papel"
+
+msgid "Papers"
+msgstr "Papéis"
+
+msgid "The paper has been saved."
+msgstr "O Papel foi cadastrado com sucesso!"
+
+msgid "The paper could not be saved. Please, try again."
+msgstr "O Papel não foi cadastrado com sucesso. Por favor, tente novamente!"
+
+msgid "The paper has been updated."
+msgstr "O Papel foi atualizado com sucesso !"
+
+msgid "The paper could not be updated. Please, try again."
+msgstr "O Papel não foi atualizado com sucesso. Por favor, tente novamente!"
+
+msgid "The paper has been deleted."
+msgstr "O Papel foi desativado com sucesso !"
+
+msgid "The paper could not be deleted. Please, try again."
+msgstr "O Papel não foi desativado com sucesso. Por favor, tente novamente!"
+
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Proposals"
+msgstr "Anúncios (Aluguel / Venda)"
+
+msgid "Add Proposal"
+msgstr "Inserir Novo Anúncio (Aluguel / Venda)"
+
+msgid "Edit Proposal"
+msgstr "Editar Anúncio (Aluguel / Venda)"
+
+msgid "Proposals"
+msgstr "Anúncios (Aluguel / Venda)"
+
+msgid "tipo_proposta"
+msgstr "Tipo de Negócio"
+
+msgid "id_apto"
+msgstr "Apto."
+
+msgid "show_contact"
+msgstr "Exibir Dados do Proprietário ?"
+
+msgid "show_data"
+msgstr "Exibir Dados ?"
+
+msgid "Contact"
+msgstr "Contato"
+
+msgid "Date of closed"
+msgstr "Data de Fechamento"
+
+msgid "The proposal has been saved."
+msgstr "O Anúncio foi cadastrado com sucesso!"
+
+msgid "The proposal could not be saved. Please, try again."
+msgstr "O Anúncio não foi cadastrado com sucesso. Por favor, tente novamente!"
+
+msgid "The proposal has been updated."
+msgstr "O Anúncio foi atualizado com sucesso!"
+
+msgid "The proposal could not be updated. Please, try again."
+msgstr "O Anúncio não foi atualizado com sucesso. Por favor, tente novamente!"
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Brands"
+msgstr "Marcas de Veículos"
+
+msgid "Add Brand"
+msgstr "Inserir Nova Marca"
+
+msgid "Edit Brand"
+msgstr "Editar Marca"
+
+msgid "Brands"
+msgstr "Marcas de Veículos"
+
+
+msgid "The vehicle has been saved."
+msgstr "A Marca foi cadastrada com sucesso!"
+
+msgid "The vehicle could not be saved. Please, try again."
+msgstr "A Marca não foi cadastrada. Por favor, tente novamente!"
+
+msgid "The vehicle has been updated."
+msgstr "A Marca foi atualizada com sucesso!"
+
+msgid "The vehicle could not be updated. Please, try again."
+msgstr "A Marca não foi atualizada. Por favor, tente novamente!"
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Vehicles"
+msgstr "Veículos"
+
+msgid "Add Vehicle"
+msgstr "Inserir Novo Veículo"
+
+msgid "Edit Vehicle"
+msgstr "Editar Veículo"
+
+msgid "Vehicles"
+msgstr "Veículos"
+
+msgid "idTipo"
+msgstr "Tipo"
+
+msgid "idMarca"
+msgstr "Marca"
+
+msgid "idModelo"
+msgstr "Modelo"
+
+msgid "idPerson"
+msgstr "Pessoa"
+
+msgid "idApto"
+msgstr "Apto"
+
+msgid "idAptoVaga"
+msgstr "usando Vaga"
+
+msgid "The vehicle has been saved."
+msgstr "O Veículo foi cadastrado com sucesso!"
+
+msgid "The vehicle could not be saved. Please, try again."
+msgstr "O Veículo não foi cadastrado. Por favor, tente novamente!"
+
+msgid "The vehicle has been updated."
+msgstr "O Veículo foi atualizado com sucesso!"
+
+msgid "The vehicle could not be updated. Please, try again."
+msgstr "O Veículo não foi atualizado. Por favor, tente novamente!"
+
+msgid "The vehicle has been deleted."
+msgstr "O Veículo foi desativado com sucesso !"
+
+msgid "The vehicle could not be deleted. Please, try again."
+msgstr "O Veículo não foi desativado com sucesso. Por favor, tente novamente!"
+
+msgid "The vehicle has been reactived."
+msgstr "O Veículo foi reativado com sucesso !"
+
+msgid "The vehicle could not be reactived. Please, try again."
+msgstr "O Veículo não foi reativado com sucesso. Por favor, tente novamente!"
+
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Reservations"
+msgstr "Reservas"
+
+msgid "Add Reservation"
+msgstr "Inserir Nova Reserva"
+
+msgid "Edit Reservation"
+msgstr "Editar Reserva"
+
+msgid "Reservations"
+msgstr "Reservas"
+
+msgid "Reserve"
+msgstr "Reservar"
+
+msgid "idArea"
+msgstr "Área"
+
+msgid "dt_pago"
+msgstr "Pago?"
+
+msgid "The reservation has been saved."
+msgstr "A Reserva foi inserida com sucesso!"
+
+msgid "The reservation could not be saved. Please, try again."
+msgstr "A Reserva não foi cadastrada com sucesso. Por favor, tente novamente!"
+
+msgid "The reservation has been updated."
+msgstr "A Reserva foi atualizada com sucesso!"
+
+msgid "The reservation could not be updated. Please, try again."
+msgstr "A Reserva não foi atualizada. Por favor, tente novamente!"
+
+msgid "Are you sure you want to delete the reservation "
+msgstr "Você tem certeza que deseja cancelar a Reserva "
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List News"
+msgstr "Notícias"
+
+msgid "Add News"
+msgstr "Inserir Nova Notícia"
+
+msgid "Edit News"
+msgstr "Editar Notícia"
+
+msgid "News"
+msgstr "Notícias"
+
+msgid "Title"
+msgstr "Título"
+
+msgid "Description"
+msgstr "Descrição"
+
+msgid "The news has been saved."
+msgstr "A Notícia foi cadastrada com sucesso!"
+
+msgid "The news could not be saved. Please, try again."
+msgstr "A Notícia não foi cadastrada . Por favor, tente novamente!"
+
+msgid "The news has been updated."
+msgstr "A Notícia foi atualizada com sucesso!"
+
+msgid "The news could not be updated. Please, try again."
+msgstr "A Notícia não foi atualizada . Por favor, tente novamente!"
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Advices"
+msgstr "Avisos"
+
+msgid "Add Advice"
+msgstr "Inserir Novo Aviso"
+
+msgid "Edit Advice"
+msgstr "Editar Aviso"
+
+msgid "Advices"
+msgstr "Avisos"
+
+msgid "The advice has been saved."
+msgstr "O Aviso foi cadastrado com sucesso!"
+
+msgid "The advice could not be saved. Please, try again."
+msgstr "O Aviso não foi cadastrado . Por favor, tente novamente!"
+
+msgid "The advice has been updated."
+msgstr "O Aviso foi atualizado com sucesso!"
+
+msgid "The advice could not be updated. Please, try again."
+msgstr "O Aviso não foi atualizado . Por favor, tente novamente!"
+
+
+// ---------------------------------------------------------------------------
+
+msgid "List Events"
+msgstr "Eventos"
+
+msgid "Add Event"
+msgstr "Inserir Novo Evento"
+
+msgid "Edit Event"
+msgstr "Editar Evento"
+
+msgid "Events"
+msgstr "Eventos"
+
+msgid "The event has been saved."
+msgstr "O Evento foi cadastrado com sucesso!"
+
+msgid "The event could not be saved. Please, try again."
+msgstr "O Evento não foi cadastrado . Por favor, tente novamente!"
+
+msgid "The event has been updated."
+msgstr "O Evento foi atualizado com sucesso!"
+
+msgid "The event could not be updated. Please, try again."
+msgstr "O Evento não foi atualizado . Por favor, tente novamente!"
+
+// ---------------------------------------------------------------------------
+
+msgid "Logs"
+msgstr "Lista de Acessos"
+
+msgid "Dt Cancel"
+msgstr "Situação"
+
+msgid "Created"
+msgstr "Cadastrado em:"
+
+msgid "Modified"
+msgstr "Modificado em:"
+// ---------------------------------------------------------------------------
+
+
+
+msgid "The image has been deleted."
+msgstr "A imagem foi apagada com sucesso!"
+
+msgid "The image could not be deleted. Please, try again."
+msgstr "A imagem não foi apagada. Por favor, tente novamente!"
+
+// ---------------------------------------------------------------------------
+
+
+msgid "January"
+msgstr "Janeiro"
+
+msgid "February"
+msgstr "Fevereiro"
+
+msgid "March"
+msgstr "Março"
+
+msgid "April"
+msgstr "Abril"
+
+msgid "May"
+msgstr "Maio"
+
+msgid "June"
+msgstr "Junho"
+
+msgid "July"
+msgstr "Julho"
+
+msgid "August"
+msgstr "Agosto"
+
+msgid "September"
+msgstr "Setembro"
+
+msgid "October"
+msgstr "Outubro"
+
+msgid "November"
+msgstr "Novembro"
+
+msgid "December"
+msgstr "Dezembro"
+
+// ---------------------------------------------------------------------------
+
+//msgid "January"
+//msgstr "Janeiro"
+
+msgid "Feb"
+msgstr "Fev"
+
+//msgid "March"
+//msgstr "Março"
+
+msgid "Apr"
+msgstr "Abr"
+
+//msgid "May"
+//msgstr "Maio"
+
+//msgid "Jun"
+//msgstr "Jun"
+
+//msgid "July"
+//msgstr "Julho"
+
+msgid "Aug"
+msgstr "Ago"
+
+msgid "Sep"
+msgstr "Set"
+
+msgid "Oct"
+msgstr "Out"
+
+//msgid "November"
+//msgstr "Novembro"
+
+msgid "Dec"
+msgstr "Dez"
+
+// ---------------------------------------------------------------------------
+
+
+msgid "Yes"
+msgstr "Sim"
+
+msgid "No"
+msgstr "Não"
+
+msgid "Edit"
+msgstr "Alterar"
+
+msgid "Delete"
+msgstr "Cancelar"
+
+msgid "BACK"
+msgstr "Voltar"
+
+msgid "PRINT"
+msgstr "IMPRIMIR"
+
+msgid "Models"
+msgstr "Módulos"
+
+msgid "Submit"
+msgstr "Confirmar"
+
+msgid "previous"
+msgstr "Anterior"
+
+msgid "next"
+msgstr "Próximo"
+
+msgid "Page"
+msgstr "Página"
+
+msgid "of"
+msgstr "de"
+
+msgid "showing"
+msgstr "exibindo"
