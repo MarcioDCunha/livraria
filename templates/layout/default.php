@@ -25,7 +25,8 @@ $cakeDescription = 'Livraria Passárgada';
         <?= $cakeDescription ?>:
         <?= $this->fetch('title') ?>
     </title>
-    <?= $this->Html->meta('icon') ?>
+    <!-- <= $this->Html->meta('icon') ?> -->
+     <?= $this->Html->meta('icon', 'favicon.png', ['type' => 'image/png']) ?>
 
     <?= $this->Html->css(['normalize.min', 'milligram.min', 'fonts', 'cake']) ?>
 
