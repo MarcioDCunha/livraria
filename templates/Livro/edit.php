@@ -5,7 +5,19 @@
  * @var string[]|\Cake\Collection\CollectionInterface $assunto
  * @var string[]|\Cake\Collection\CollectionInterface $autor
  */
+
+
+
 ?>
+<script>
+$(document).ready(function(){
+   $('.money').mask('000.000.000,00', {reverse: true});
+  
+  $(".money").change(function(){
+    $("#value").html($(this).val().replace('.',''));
+  })
+});
+</script>
 <div class="row">
     <aside class="column">
         <div class="side-nav">
@@ -28,9 +40,10 @@
                     echo $this->Form->control('Editora');
                     echo $this->Form->control('Edicao');
                     echo $this->Form->control('AnoPublicacao');
-                    echo $this->Form->control('Preco');
+                    //echo $this->Form->control('Preco', ['class' => 'mask-money','label' => 'Preço']);
+                    echo $this->Form->control('Preco', ['class' => 'money','label' => 'Preço','type' => 'text']);
                     echo $this->Form->control('assunto._ids', ['empty' => ['0' => '-- Selecione uma opção --']], ['options' => $assunto]);
-                    echo $this->Form->control('autor._ids', ['empty' => ['0' => '-- Selecione uma opção --']], ['options' => $autor]);
+                    echo $this->Form->control('autor._ids', ['empty' => ['0' => '-- Selecione uma ou mais opções --']], ['options' => $autor]);
                 ?>
             </fieldset>
             <?= $this->Form->button(__('Submit')) ?>

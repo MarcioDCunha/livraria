@@ -28,7 +28,7 @@
                     <td><?= h($livro->Editora) ?></td>
                     <td class="center"><?= $this->Number->format($livro->Edicao) ?>ª</td>
                     <td class="center"><?= h($livro->AnoPublicacao) ?></td>
-                    <td>R$ <?= $this->Number->format($livro->Preco) ?></td>
+                    <td>R$ <?= h($livro->Preco, 'pt-br') ?></td>
                     <td class="actions center">
                         <?= $this->Html->link(__('View'), ['action' => 'view', $livro->Codl]) ?>
                         <?= $this->Html->link(__('Edit'), ['action' => 'edit', $livro->Codl]) ?>

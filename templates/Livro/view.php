@@ -40,7 +40,7 @@
                 </tr>
                 <tr>
                     <th><?= __('Preco') ?></th>
-                    <td><?= $this->Number->format($livro->Preco) ?></td>
+                    <td>R$ <?= h($livro->Preco, 'pt-br') ?></td>
                 </tr>
             </table>
             <div class="related">

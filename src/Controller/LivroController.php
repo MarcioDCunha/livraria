@@ -47,16 +47,15 @@ class LivroController extends AppController
     public function add()
     {
         $livro = $this->Livro->newEmptyEntity();
-        $livro_ar =  $this->Livro->find()->order(['Codl' => 'DESC'])->first();
-        $livro_id = ($livro_ar->Codl) + 1;
 
         if ($this->request->is('post')) {
             $livro = $this->Livro->patchEntity($livro, $this->request->getData());
-            $livro->Codl = $livro_id;
-            //debug($livro);
-            //debug($livro->Codl);
+            //$livro['Preco'] = str_replace('.', '', $livro['Preco']);
+            //$livro['Preco'] = floatval($livro['Preco']);
+
+            //debug($livro['Preco']);
             //stop;
-            if ($this->Livro->save($livro)) {    // , ['livro_id' => $livro->Codl]
+            if ($this->Livro->save($livro)) {
                 $this->Flash->success(__('The livro has been saved.'));
 
                 return $this->redirect(['action' => 'index']);
@@ -82,6 +81,11 @@ class LivroController extends AppController
         ]);
         if ($this->request->is(['patch', 'post', 'put'])) {
             $livro = $this->Livro->patchEntity($livro, $this->request->getData());
+            //$livro['Preco'] = str_replace('.', '', $livro['Preco']);
+            //$livro['Preco'] = floatval($livro['Preco']);
+
+            // debug($livro['Preco']);
+            // stop;
             if ($this->Livro->save($livro)) {
                 $this->Flash->success(__('The livro has been saved.'));
 

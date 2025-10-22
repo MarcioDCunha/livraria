@@ -24,7 +24,7 @@
                 <legend><?= __('Edit Autor') ?></legend>
                 <?php
                     echo $this->Form->control('Nome');
-                    echo $this->Form->control('livro._ids', ['empty' => ['0' => '-- Selecione uma opção --']], ['options' => $livro]);
+                    echo $this->Form->control('livro._ids', ['empty' => ['0' => '-- Selecione uma ou mais opções --']], ['options' => $livro]);
                 ?>
             </fieldset>
             <?= $this->Form->button(__('Submit')) ?>

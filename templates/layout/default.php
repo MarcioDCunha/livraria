@@ -32,6 +32,10 @@ $cakeDescription = 'Livraria Passárgada';
     <?= $this->fetch('meta') ?>
     <?= $this->fetch('css') ?>
     <?= $this->fetch('script') ?>
+    <!-- <link rel="stylesheet" href="css/bootstrap.min.css"> -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <script src="https://igorescobar.github.io/jQuery-Mask-Plugin/js/jquery.mask.min.js"></script>
+    <!-- <script src="https://cdn.es.gov.br/scripts/jquery/jquery-maskedinput/1.4.1/jquery.maskedinput-1.4.1.min.js"></script> -->
 </head>
 <body>
     <nav class="top-nav">
@@ -52,6 +56,11 @@ $cakeDescription = 'Livraria Passárgada';
             <?= $this->fetch('content') ?>
         </div>
     </main>
+    <script src="js/jquery-3.7.1.min.js"></script>
+    <script src="js/jQuery-Mask/dist/jquery.mask.min.js"></script>
+    <!-- <script src="js/bootstrap.bundle.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script> -->
 
 </body>
 </html>

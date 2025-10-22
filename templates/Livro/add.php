@@ -6,6 +6,22 @@
  * @var \Cake\Collection\CollectionInterface|string[] $autor
  */
 ?>
+<script>
+$(document).ready(function(){
+   $('.money').mask('000.000.000,00', {reverse: true});
+  
+  $(".money").change(function(){
+    //var mystr = $(this).val().replace('.', '');
+    //mystr = mystr.replace(',', '.');
+    //mystr = parseFloat(mystr);
+    //$("#value").html(mystr);
+    $("#value").html($(this).val().replace('.',''));
+    //console.log('Olá, meu nome é ${mystr} ');
+  })
+  
+});
+</script>
+
 <div class="row">
     <aside class="column">
         <div class="side-nav">
@@ -25,9 +41,9 @@
                     echo $this->Form->control('Editora');
                     echo $this->Form->control('Edicao');
                     echo $this->Form->control('AnoPublicacao');
-                    echo $this->Form->control('Preco');
-                    echo $this->Form->control('assunto._ids', ['empty' => ['0' => '-- Selecione uma opção --']], ['options' => $assunto]);
-                    echo $this->Form->control('autor._ids', ['empty' => ['0' => '-- Selecione uma opção --']], ['options' => $autor]);
+                    echo $this->Form->control('Preco', ['class' => 'money','label' => 'Preço','type' => 'text']);
+                    echo $this->Form->control('assunto._ids', ['empty' => ['0' => '-- Selecione uma ou mais opções --']], ['options' => $assunto]);
+                    echo $this->Form->control('autor._ids', ['empty' => ['0' => '-- Selecione uma ou mais opções --']], ['class' => 'multiplos'], ['options' => $autor]);
                 ?>
             </fieldset>
             <?= $this->Form->button(__('Submit')) ?>
@@ -35,3 +51,4 @@
         </div>
     </div>
 </div>
+<!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-maskmoney/3.0.2/jquery.maskMoney.min.js"></script> -->

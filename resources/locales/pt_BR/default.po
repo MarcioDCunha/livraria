@@ -6,9 +6,62 @@ msgstr "Apartamentos a Venda"
 
 msgid "Actions"
 msgstr "Ações"
+-----------------------------------------
+msgid "List Livro"
+msgstr "Listar Livros"
 
+msgid "List Autor"
+msgstr "Listar Autores"
+
+msgid "List Assunto"
+msgstr "Listar Assuntos"
+-----------------------------------------
+msgid "New Livro"
+msgstr "Novo Livro"
+
+msgid "New Autor"
+msgstr "Novo Autor"
+
+msgid "New Assunto"
+msgstr "Novo Assunto"
+-----------------------------------------
 msgid "Add Livro"
 msgstr "Adicionar Livro"
+
+msgid "Add Autor"
+msgstr "Adicionar Autor"
+
+msgid "Add Assunto"
+msgstr "Adicionar Assunto"
+-----------------------------------------
+msgid "Edit Livro"
+msgstr "Adicionar Livro"
+
+msgid "Edit Autor"
+msgstr "Adicionar Autor"
+
+msgid "Edit Assunto"
+msgstr "Adicionar Assunto"
+-----------------------------------------
+msgid "The livro has been saved."
+msgstr "O Livro foi salvo com sucesso!"
+
+msgid "The livro has been deleted."
+msgstr "O Livro foi apagado com sucesso!"
+-----------------------------------------
+msgid "The autor has been saved."
+msgstr "O Autor foi salvo com sucesso!"
+
+msgid "The autor has been deleted."
+msgstr "O Autor foi apagado com sucesso!"
+-----------------------------------------
+msgid "The assunto has been saved."
+msgstr "O Assunto foi salvo com sucesso!"
+
+msgid "The assunto has been deleted."
+msgstr "O Assunto foi apagado com sucesso!"
+-----------------------------------------
+
 
 msgid "Happy birthday to you..."
 msgstr "Feliz Aniversário !!"

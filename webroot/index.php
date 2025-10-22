@@ -38,3 +38,26 @@ $server = new Server(new Application(dirname(__DIR__) . '/config'));
 
 // Run the request/response through the application and emit the response.
 $server->emit($server->run());
+    /**
+     * Mascaras
+     */
+    function mask($val, $mask)
+    {
+         $maskared = '';
+         $k = 0;
+         for($i = 0; $i<=strlen($mask)-1; $i++)
+         {
+         if($mask[$i] == '#')
+         {
+         if(isset($val[$k]))
+         $maskared .= $val[$k++];
+         }
+         else
+         {
+         if(isset($mask[$i]))
+         $maskared .= $mask[$i];
+         }
+         }
+         return $maskared;
+    }
+?>
