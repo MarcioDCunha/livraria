@@ -42,24 +42,51 @@ msgstr "Adicionar Autor"
 
 msgid "Edit Assunto"
 msgstr "Adicionar Assunto"
+
+-----------------------------------------
+msgid "View"
+msgstr "Ver"
+
 -----------------------------------------
 msgid "The livro has been saved."
-msgstr "O Livro foi salvo com sucesso!"
+msgstr "O Livro foi salvo com sucesso !"
 
 msgid "The livro has been deleted."
-msgstr "O Livro foi apagado com sucesso!"
+msgstr "O Livro foi apagado com sucesso !"
 -----------------------------------------
 msgid "The autor has been saved."
-msgstr "O Autor foi salvo com sucesso!"
+msgstr "O Autor foi salvo com sucesso !"
 
 msgid "The autor has been deleted."
-msgstr "O Autor foi apagado com sucesso!"
+msgstr "O Autor foi apagado com sucesso !"
 -----------------------------------------
 msgid "The assunto has been saved."
-msgstr "O Assunto foi salvo com sucesso!"
+msgstr "O Assunto foi salvo com sucesso !"
 
 msgid "The assunto has been deleted."
-msgstr "O Assunto foi apagado com sucesso!"
+msgstr "O Assunto foi apagado com sucesso !"
+-----------------------------------------
+msgid "Titulo"
+msgstr "TÍtulo"
+
+msgid "AnoPublicacao"
+msgstr "Ano Publicação"
+
+msgid "Edicao"
+msgstr "Edição"
+
+msgid "Preco"
+msgstr "Preço"
+-----------------------------------------
+
+msgid "Related Assunto"
+msgstr "Assuntos Relacionados"
+
+msgid "Related Autor"
+msgstr "Autores Relacionados"
+
+msgid "Related Livro"
+msgstr "Livros Relacionados"
 -----------------------------------------
 
 
@@ -72,6 +99,11 @@ msgstr "Administração do Site"
 msgid "Configurations Place"
 msgstr "Configurações do Site"
 
+-----------------------------------------
+msgid "Page {{page}} of {{pages}}, showing {{current}} record(s) out of {{count}} total"
+msgstr "Página {{page}} de {{pages}}. Mostrando {{current}} registros(s) de um total de {{count}} registros."
+
+-----------------------------------------
 msgid "Page"
 msgstr "Página"
 
@@ -551,6 +583,9 @@ msgstr "A Reserva não foi atualizada. Por favor, tente novamente!"
 msgid "Are you sure you want to delete the reservation "
 msgstr "Você tem certeza que deseja cancelar a Reserva "
 
+msgid "Are you sure you want to delete # {0}? "
+msgstr "Você tem certeza que deseja apagar o reg. Nº {0} ?"
+
 
 // ---------------------------------------------------------------------------
 
@@ -751,7 +786,7 @@ msgid "Edit"
 msgstr "Alterar"
 
 msgid "Delete"
-msgstr "Cancelar"
+msgstr "Apagar"
 
 msgid "BACK"
 msgstr "Voltar"
